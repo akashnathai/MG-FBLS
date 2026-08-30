@@ -1,0 +1,14 @@
+
+# Python 3.10+ is required; the published run used Python 3.13.9.
+#
+# The notebook of record (notebooks/MG_FBLS_v4_fixed.ipynb) was executed on a
+# different, older stack -- Python 3.12.13, numpy 2.0.2, scikit-learn 1.6.1,
+# torch 2.11.0+cu128 on a CUDA T4.  See the "Environment" section of README.md.
+
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+pandas==2.3.3
+matplotlib==3.10.6
+torch==2.12.0
+pytest==8.4.2

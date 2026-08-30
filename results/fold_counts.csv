@@ -1,0 +1,18 @@
+Method,BBCSport,BBC,BBC4,3Sources,Handwritten
+MG-FBLS (ours),30,30,30,30,30
+MG-FBLS + stack,30,30,30,30,30
+Best single view,30,30,30,30,30
+CCA + SVM,30,30,30,30,30
+Concat + SVM-RBF,30,30,30,30,30
+Concat + MLP,30,30,30,30,30
+Concat + RF,30,30,30,30,30
+Concat + LogReg,30,30,30,30,30
+Concat + BLS,30,30,30,30,30
+Concat + FBLS,30,30,30,30,30
+Concat + E-FBLS,30,30,30,30,30
+RSM-BLS,30,30,30,30,30
+TMC (reimpl.),30,30,30,30,30
+ETMC (reimpl.),30,30,30,30,30
+RCML (reimpl.),30,30,30,30,30
+QMF (reimpl.),30,30,30,30,30
+CVA-Net (reimpl.),30,30,30,30,30

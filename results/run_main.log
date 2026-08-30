@@ -1,0 +1,904 @@
+ENVIRONMENT
+  python       3.13.9
+  numpy        2.3.5
+  scipy        1.16.3
+  sklearn      1.7.2
+  platform     Windows-11-10.0.26200-SP0
+  processor    Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+  cpu_count    20
+  torch        2.12.0+cpu
+  device       cpu
+
+PROTOCOL: stratified 10-fold CV x 3 seeds [42, 17, 91] = 30 fold-evaluations per method per dataset
+PREPROCESSING: fold-internal
+
+    Dataset    n  Views  K  Type                  Raw dims
+   BBCSport  544      2  5  text              [3183, 3203]
+        BBC 2012      2  5  text              [6838, 6790]
+       BBC4  685      4  5  text  [4659, 4633, 4665, 4684]
+   3Sources  169      3  6  text        [3560, 3631, 3068]
+Handwritten 2000      6 10 dense [76, 216, 64, 240, 47, 6]
+
+17 methods registered
+
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+
+=== BBCSport  n=544 V=2 K=5 (239s) ===
+  MG-FBLS (ours)         Acc  98.34+- 1.20   F1  98.44+- 1.18   fit   0.128s
+  MG-FBLS + stack        Acc  96.38+- 3.85   F1  96.93+- 3.29   fit   0.449s
+  Best single view       Acc  98.28+- 2.01   F1  98.45+- 1.94   fit   0.067s
+  CCA + SVM              Acc  97.55+- 1.80   F1  97.88+- 1.64   fit   0.865s
+  Concat + SVM-RBF       Acc  98.71+- 1.35   F1  98.93+- 1.17   fit   0.016s
+  Concat + MLP           Acc  99.08+- 1.14   F1  99.19+- 1.01   fit   0.339s
+  Concat + RF            Acc  96.81+- 2.17   F1  96.98+- 2.25   fit   0.945s
+  Concat + LogReg        Acc  98.53+- 1.38   F1  98.74+- 1.23   fit   0.009s
+  Concat + BLS           Acc  98.16+- 1.34   F1  98.52+- 1.13   fit   0.056s
+  Concat + FBLS          Acc  94.49+- 3.08   F1  94.83+- 3.03   fit   0.092s
+  Concat + E-FBLS        Acc  97.79+- 1.80   F1  98.08+- 1.59   fit   0.285s
+  RSM-BLS                Acc  98.28+- 1.16   F1  98.63+- 0.99   fit   0.360s
+  TMC (reimpl.)          Acc  98.47+- 1.66   F1  98.52+- 1.75   fit   0.677s
+  ETMC (reimpl.)         Acc  98.41+- 1.56   F1  98.50+- 1.61   fit   0.891s
+  RCML (reimpl.)         Acc  98.53+- 1.61   F1  98.53+- 1.70   fit   0.686s
+  QMF (reimpl.)          Acc  98.41+- 1.89   F1  98.61+- 1.81   fit   0.423s
+  CVA-Net (reimpl.)      Acc  96.63+- 2.37   F1  97.02+- 2.24   fit   1.402s
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+
+=== BBC  n=2012 V=2 K=5 (689s) ===
+  MG-FBLS (ours)         Acc  96.85+- 1.14   F1  96.93+- 1.12   fit   0.263s
+  MG-FBLS + stack        Acc  94.14+- 2.28   F1  94.28+- 2.23   fit   0.961s
+  Best single view       Acc  96.47+- 1.11   F1  96.53+- 1.08   fit   0.341s
+  CCA + SVM              Acc  96.60+- 1.34   F1  96.72+- 1.29   fit   2.205s
+  Concat + SVM-RBF       Acc  97.41+- 1.09   F1  97.50+- 1.05   fit   0.065s
+  Concat + MLP           Acc  97.18+- 1.12   F1  97.27+- 1.08   fit   1.282s
+  Concat + RF            Acc  96.11+- 1.26   F1  96.19+- 1.21   fit   3.870s
+  Concat + LogReg        Acc  97.25+- 0.97   F1  97.34+- 0.93   fit   0.017s
+  Concat + BLS           Acc  97.05+- 1.05   F1  97.12+- 1.01   fit   0.100s
+  Concat + FBLS          Acc  93.16+- 1.94   F1  93.27+- 1.92   fit   0.786s
+  Concat + E-FBLS        Acc  96.11+- 1.36   F1  96.19+- 1.33   fit   2.423s
+  RSM-BLS                Acc  96.95+- 1.03   F1  97.04+- 0.98   fit   0.720s
+  TMC (reimpl.)          Acc  96.87+- 1.04   F1  96.96+- 0.99   fit   1.267s
+  ETMC (reimpl.)         Acc  96.82+- 1.04   F1  96.90+- 1.00   fit   1.995s
+  RCML (reimpl.)         Acc  96.92+- 1.09   F1  97.00+- 1.04   fit   1.370s
+  QMF (reimpl.)          Acc  96.65+- 1.25   F1  96.74+- 1.19   fit   0.986s
+  CVA-Net (reimpl.)      Acc  96.07+- 1.06   F1  96.18+- 1.01   fit   3.385s
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+
+=== BBC4  n=685 V=4 K=5 (552s) ===
+  MG-FBLS (ours)         Acc  96.40+- 2.02   F1  96.37+- 2.07   fit   0.307s
+  MG-FBLS + stack        Acc  96.25+- 2.69   F1  96.24+- 2.81   fit   1.100s
+  Best single view       Acc  92.55+- 3.13   F1  92.25+- 3.55   fit   0.170s
+  CCA + SVM              Acc  96.01+- 2.33   F1  96.09+- 2.46   fit   2.535s
+  Concat + SVM-RBF       Acc  96.84+- 2.42   F1  96.97+- 2.32   fit   0.029s
+  Concat + MLP           Acc  97.27+- 1.88   F1  97.43+- 1.87   fit   0.567s
+  Concat + RF            Acc  94.40+- 1.90   F1  93.90+- 2.31   fit   1.528s
+  Concat + LogReg        Acc  97.08+- 2.10   F1  97.19+- 2.03   fit   0.011s
+  Concat + BLS           Acc  97.18+- 1.76   F1  97.26+- 1.77   fit   0.105s
+  Concat + FBLS          Acc  87.98+- 3.90   F1  87.74+- 4.11   fit   0.520s
+  Concat + E-FBLS        Acc  92.70+- 2.91   F1  92.56+- 3.34   fit   1.589s
+  RSM-BLS                Acc  96.40+- 2.12   F1  96.44+- 2.12   fit   0.686s
+  TMC (reimpl.)          Acc  93.38+- 1.99   F1  93.12+- 2.27   fit   1.441s
+  ETMC (reimpl.)         Acc  93.82+- 2.03   F1  93.66+- 2.26   fit   1.796s
+  RCML (reimpl.)         Acc  93.14+- 1.78   F1  92.83+- 2.09   fit   1.488s
+  QMF (reimpl.)          Acc  94.31+- 2.04   F1  94.01+- 2.48   fit   0.973s
+  CVA-Net (reimpl.)      Acc  91.09+- 2.89   F1  91.00+- 3.10   fit   2.910s
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+
+=== 3Sources  n=169 V=3 K=6 (162s) ===
+  MG-FBLS (ours)         Acc  86.19+- 7.67   F1  79.42+-12.75   fit   0.094s
+  MG-FBLS + stack        Acc  86.61+- 6.80   F1  79.31+-12.84   fit   0.359s
+  Best single view       Acc  88.80+- 7.78   F1  84.84+-13.38   fit   0.022s
+  CCA + SVM              Acc  83.85+- 7.72   F1  74.44+-15.72   fit   1.142s
+  Concat + SVM-RBF       Acc  89.77+- 7.43   F1  84.31+-13.53   fit   0.003s
+  Concat + MLP           Acc  91.54+- 6.56   F1  86.94+-11.11   fit   0.245s
+  Concat + RF            Acc  90.94+- 5.84   F1  84.69+-11.39   fit   0.380s
+  Concat + LogReg        Acc  90.15+- 6.87   F1  84.59+-12.40   fit   0.007s
+  Concat + BLS           Acc  86.76+- 7.44   F1  79.67+-11.65   fit   0.029s
+  Concat + FBLS          Acc  84.42+- 7.70   F1  77.42+-12.35   fit   0.050s
+  Concat + E-FBLS        Acc  87.38+- 6.41   F1  80.25+-11.38   fit   0.150s
+  RSM-BLS                Acc  86.61+- 6.80   F1  80.41+-11.74   fit   0.252s
+  TMC (reimpl.)          Acc  67.07+-12.63   F1  40.86+-23.74   fit   0.347s
+  ETMC (reimpl.)         Acc  64.09+-13.26   F1  38.05+-22.11   fit   0.437s
+  RCML (reimpl.)         Acc  65.66+-11.36   F1  37.79+-21.25   fit   0.358s
+  QMF (reimpl.)          Acc  73.79+-13.99   F1  56.99+-26.79   fit   0.293s
+  CVA-Net (reimpl.)      Acc  73.38+-11.76   F1  56.53+-18.36   fit   1.005s
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\anaconda3\Lib\site-packages\sklearn\cross_decomposition\_pls.py:104: ConvergenceWarning: Maximum number of iterations reached
+  warnings.warn("Maximum number of iterations reached", ConvergenceWarning)
+C:\Users\LOQ\Desktop\MG-FBLS\mgfbls\neural.py:264: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  enc=nn.TransformerEncoder(nn.TransformerEncoderLayer(
+
+=== Handwritten  n=2000 V=6 K=10 (2178s) ===
+  MG-FBLS (ours)         Acc  98.58+- 0.88   F1  98.58+- 0.87   fit   2.581s
+  MG-FBLS + stack        Acc  98.70+- 0.87   F1  98.70+- 0.87   fit   7.326s
+  Best single view       Acc  98.12+- 1.05   F1  98.11+- 1.05   fit   1.279s
+  CCA + SVM              Acc  98.82+- 0.89   F1  98.81+- 0.89   fit   9.966s
+  Concat + SVM-RBF       Acc  98.63+- 0.92   F1  98.63+- 0.92   fit   0.162s
+  Concat + MLP           Acc  98.28+- 1.17   F1  98.28+- 1.18   fit   0.996s
+  Concat + RF            Acc  98.88+- 0.81   F1  98.88+- 0.81   fit   6.697s
+  Concat + LogReg        Acc  98.48+- 1.06   F1  98.48+- 1.06   fit   0.044s
+  Concat + BLS           Acc  98.68+- 1.00   F1  98.68+- 1.00   fit   0.304s
+  Concat + FBLS          Acc  88.65+- 2.83   F1  88.54+- 2.87   fit   3.112s
+  Concat + E-FBLS        Acc  95.32+- 1.68   F1  95.29+- 1.69   fit   9.443s
+  RSM-BLS                Acc  98.50+- 1.08   F1  98.50+- 1.08   fit   1.571s
+  TMC (reimpl.)          Acc  97.67+- 1.21   F1  97.66+- 1.21   fit   4.450s
+  ETMC (reimpl.)         Acc  97.93+- 1.19   F1  97.93+- 1.19   fit   5.399s
+  RCML (reimpl.)         Acc  97.60+- 1.18   F1  97.59+- 1.18   fit   4.762s
+  QMF (reimpl.)          Acc  97.20+- 1.43   F1  97.20+- 1.43   fit   3.771s
+  CVA-Net (reimpl.)      Acc  97.82+- 1.22   F1  97.81+- 1.22   fit  10.402s
+
+TOTAL WALL CLOCK: 3820s
+
+
+ACCURACY (%), mean +- std over 30 fold-evaluations
+
+           Method      BBCSport           BBC          BBC4       3Sources   Handwritten
+   MG-FBLS (ours) 98.34 +- 1.20 96.85 +- 1.14 96.40 +- 2.02  86.19 +- 7.67 98.58 +- 0.88
+  MG-FBLS + stack 96.38 +- 3.85 94.14 +- 2.28 96.25 +- 2.69  86.61 +- 6.80 98.70 +- 0.87
+ Best single view 98.28 +- 2.01 96.47 +- 1.11 92.55 +- 3.13  88.80 +- 7.78 98.12 +- 1.05
+        CCA + SVM 97.55 +- 1.80 96.60 +- 1.34 96.01 +- 2.33  83.85 +- 7.72 98.82 +- 0.89
+ Concat + SVM-RBF 98.71 +- 1.35 97.41 +- 1.09 96.84 +- 2.42  89.77 +- 7.43 98.63 +- 0.92
+     Concat + MLP 99.08 +- 1.14 97.18 +- 1.12 97.27 +- 1.88  91.54 +- 6.56 98.28 +- 1.17
+      Concat + RF 96.81 +- 2.17 96.11 +- 1.26 94.40 +- 1.90  90.94 +- 5.84 98.88 +- 0.81
+  Concat + LogReg 98.53 +- 1.38 97.25 +- 0.97 97.08 +- 2.10  90.15 +- 6.87 98.48 +- 1.06
+     Concat + BLS 98.16 +- 1.34 97.05 +- 1.05 97.18 +- 1.76  86.76 +- 7.44 98.68 +- 1.00
+    Concat + FBLS 94.49 +- 3.08 93.16 +- 1.94 87.98 +- 3.90  84.42 +- 7.70 88.65 +- 2.83
+  Concat + E-FBLS 97.79 +- 1.80 96.11 +- 1.36 92.70 +- 2.91  87.38 +- 6.41 95.32 +- 1.68
+          RSM-BLS 98.28 +- 1.16 96.95 +- 1.03 96.40 +- 2.12  86.61 +- 6.80 98.50 +- 1.08
+    TMC (reimpl.) 98.47 +- 1.66 96.87 +- 1.04 93.38 +- 1.99 67.07 +- 12.63 97.67 +- 1.21
+   ETMC (reimpl.) 98.41 +- 1.56 96.82 +- 1.04 93.82 +- 2.03 64.09 +- 13.26 97.93 +- 1.19
+   RCML (reimpl.) 98.53 +- 1.61 96.92 +- 1.09 93.14 +- 1.78 65.66 +- 11.36 97.60 +- 1.18
+    QMF (reimpl.) 98.41 +- 1.89 96.65 +- 1.25 94.31 +- 2.04 73.79 +- 13.99 97.20 +- 1.43
+CVA-Net (reimpl.) 96.63 +- 2.37 96.07 +- 1.06 91.09 +- 2.89 73.38 +- 11.76 97.82 +- 1.22
+
+
+MACRO-F1 (%)
+
+           Method      BBCSport           BBC          BBC4       3Sources   Handwritten
+   MG-FBLS (ours) 98.44 +- 1.18 96.93 +- 1.12 96.37 +- 2.07 79.42 +- 12.75 98.58 +- 0.87
+  MG-FBLS + stack 96.93 +- 3.29 94.28 +- 2.23 96.24 +- 2.81 79.31 +- 12.84 98.70 +- 0.87
+ Best single view 98.45 +- 1.94 96.53 +- 1.08 92.25 +- 3.55 84.84 +- 13.38 98.11 +- 1.05
+        CCA + SVM 97.88 +- 1.64 96.72 +- 1.29 96.09 +- 2.46 74.44 +- 15.72 98.81 +- 0.89
+ Concat + SVM-RBF 98.93 +- 1.17 97.50 +- 1.05 96.97 +- 2.32 84.31 +- 13.53 98.63 +- 0.92
+     Concat + MLP 99.19 +- 1.01 97.27 +- 1.08 97.43 +- 1.87 86.94 +- 11.11 98.28 +- 1.18
+      Concat + RF 96.98 +- 2.25 96.19 +- 1.21 93.90 +- 2.31 84.69 +- 11.39 98.88 +- 0.81
+  Concat + LogReg 98.74 +- 1.23 97.34 +- 0.93 97.19 +- 2.03 84.59 +- 12.40 98.48 +- 1.06
+     Concat + BLS 98.52 +- 1.13 97.12 +- 1.01 97.26 +- 1.77 79.67 +- 11.65 98.68 +- 1.00
+    Concat + FBLS 94.83 +- 3.03 93.27 +- 1.92 87.74 +- 4.11 77.42 +- 12.35 88.54 +- 2.87
+  Concat + E-FBLS 98.08 +- 1.59 96.19 +- 1.33 92.56 +- 3.34 80.25 +- 11.38 95.29 +- 1.69
+          RSM-BLS 98.63 +- 0.99 97.04 +- 0.98 96.44 +- 2.12 80.41 +- 11.74 98.50 +- 1.08
+    TMC (reimpl.) 98.52 +- 1.75 96.96 +- 0.99 93.12 +- 2.27 40.86 +- 23.74 97.66 +- 1.21
+   ETMC (reimpl.) 98.50 +- 1.61 96.90 +- 1.00 93.66 +- 2.26 38.05 +- 22.11 97.93 +- 1.19
+   RCML (reimpl.) 98.53 +- 1.70 97.00 +- 1.04 92.83 +- 2.09 37.79 +- 21.25 97.59 +- 1.18
+    QMF (reimpl.) 98.61 +- 1.81 96.74 +- 1.19 94.01 +- 2.48 56.99 +- 26.79 97.20 +- 1.43
+CVA-Net (reimpl.) 97.02 +- 2.24 96.18 +- 1.01 91.00 +- 3.10 56.53 +- 18.36 97.81 +- 1.22
+
+
+TRAIN TIME (s per fold, EXCLUDING shared preprocessing)
+
+           Method BBCSport   BBC  BBC4 3Sources Handwritten
+   MG-FBLS (ours)    0.128 0.263 0.307    0.094       2.581
+  MG-FBLS + stack    0.449 0.961 1.100    0.359       7.326
+ Best single view    0.067 0.341 0.170    0.022       1.279
+        CCA + SVM    0.865 2.205 2.535    1.142       9.966
+ Concat + SVM-RBF    0.016 0.065 0.029    0.003       0.162
+     Concat + MLP    0.339 1.282 0.567    0.245       0.996
+      Concat + RF    0.945 3.870 1.528    0.380       6.697
+  Concat + LogReg    0.009 0.017 0.011    0.007       0.044
+     Concat + BLS    0.056 0.100 0.105    0.029       0.304
+    Concat + FBLS    0.092 0.786 0.520    0.050       3.112
+  Concat + E-FBLS    0.285 2.423 1.589    0.150       9.443
+          RSM-BLS    0.360 0.720 0.686    0.252       1.571
+    TMC (reimpl.)    0.677 1.267 1.441    0.347       4.450
+   ETMC (reimpl.)    0.891 1.995 1.796    0.437       5.399
+   RCML (reimpl.)    0.686 1.370 1.488    0.358       4.762
+    QMF (reimpl.)    0.423 0.986 0.973    0.293       3.771
+CVA-Net (reimpl.)    1.402 3.385 2.910    1.005      10.402
+
+
+FOLDS CONTRIBUTING TO EACH CELL (must all be 30)
+
+           Method  BBCSport  BBC  BBC4  3Sources  Handwritten
+   MG-FBLS (ours)        30   30    30        30           30
+  MG-FBLS + stack        30   30    30        30           30
+ Best single view        30   30    30        30           30
+        CCA + SVM        30   30    30        30           30
+ Concat + SVM-RBF        30   30    30        30           30
+     Concat + MLP        30   30    30        30           30
+      Concat + RF        30   30    30        30           30
+  Concat + LogReg        30   30    30        30           30
+     Concat + BLS        30   30    30        30           30
+    Concat + FBLS        30   30    30        30           30
+  Concat + E-FBLS        30   30    30        30           30
+          RSM-BLS        30   30    30        30           30
+    TMC (reimpl.)        30   30    30        30           30
+   ETMC (reimpl.)        30   30    30        30           30
+   RCML (reimpl.)        30   30    30        30           30
+    QMF (reimpl.)        30   30    30        30           30
+CVA-Net (reimpl.)        30   30    30        30           30
+
+All cells are means over the full 30 fold-evaluations.
+FAILURE COUNT: 0  -- every fold completed.
+SVD driver usage: {'gesdd': 6120, 'gesvd': 0, 'gram': 0}
+
+========================================================================
+SANITY CHECKS
+========================================================================
+
+BBCSport: best single view = 98.28%
+  methods that BEAT it : 8/16
+  methods that DO NOT  : MG-FBLS + stack, CCA + SVM, Concat + RF, Concat + BLS, Concat + FBLS, Concat + E-FBLS, RSM-BLS, CVA-Net (reimpl.)
+
+BBC: best single view = 96.47%
+  methods that BEAT it : 11/16
+  methods that DO NOT  : MG-FBLS + stack, Concat + RF, Concat + FBLS, Concat + E-FBLS, CVA-Net (reimpl.)
+
+BBC4: best single view = 92.55%
+  methods that BEAT it : 14/16
+  methods that DO NOT  : Concat + FBLS, CVA-Net (reimpl.)
+
+3Sources: best single view = 88.80%
+  methods that BEAT it : 4/16
+  methods that DO NOT  : MG-FBLS (ours), MG-FBLS + stack, CCA + SVM, Concat + BLS, Concat + FBLS, Concat + E-FBLS, RSM-BLS, TMC (reimpl.), ETMC (reimpl.), RCML (reimpl.), QMF (reimpl.), CVA-Net (reimpl.)
+
+Handwritten: best single view = 98.12%
+  methods that BEAT it : 9/16
+  methods that DO NOT  : Concat + FBLS, Concat + E-FBLS, TMC (reimpl.), ETMC (reimpl.), RCML (reimpl.), QMF (reimpl.), CVA-Net (reimpl.)
+
+-> If any method loses to the best single view, the claim that every
+   fusion method beats it must be rewritten.
+
+Column winners (accuracy):
+  BBCSport       Concat + MLP           99.08%
+  BBC            Concat + SVM-RBF       97.41%
+  BBC4           Concat + MLP           97.27%
+  3Sources       Concat + MLP           91.54%
+  Handwritten    Concat + RF            98.88%
+
+-> Every winner must be DISCUSSED, not merely bolded.
+
+wrote C:\Users\LOQ\Desktop\MG-FBLS\results/mv_main.json

@@ -1,0 +1,23 @@
+# Generated data, results and figures are never committed.
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+.venv/
+venv/
+
+# Documents
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude
+.idea/

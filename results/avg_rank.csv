@@ -1,0 +1,18 @@
+,0
+Concat + MLP,3.0
+Concat + SVM-RBF,3.4
+Concat + LogReg,4.0
+Concat + BLS,5.0
+RSM-BLS,5.4
+MG-FBLS (ours),8.0
+Concat + RF,8.6
+CCA + SVM,9.2
+Best single view,9.8
+QMF (reimpl.),10.4
+MG-FBLS + stack,10.4
+TMC (reimpl.),11.0
+ETMC (reimpl.),11.2
+RCML (reimpl.),11.2
+Concat + E-FBLS,12.4
+CVA-Net (reimpl.),14.2
+Concat + FBLS,15.8

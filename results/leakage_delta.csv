@@ -1,0 +1,21 @@
+Dataset,Method,Global,Fold,Delta
+BBCSport,MG-FBLS (ours),99.08,98.16,+0.92
+BBCSport,Concat + LogReg,99.27,98.35,+0.92
+BBCSport,Concat + SVM-RBF,99.08,98.54,+0.55
+BBCSport,Concat + RF,96.88,97.25,-0.37
+BBC,MG-FBLS (ours),97.07,97.02,+0.05
+BBC,Concat + LogReg,97.17,97.22,-0.05
+BBC,Concat + SVM-RBF,97.61,97.37,+0.25
+BBC,Concat + RF,96.32,96.02,+0.30
+BBC4,MG-FBLS (ours),96.35,96.06,+0.29
+BBC4,Concat + LogReg,97.22,97.37,-0.15
+BBC4,Concat + SVM-RBF,96.49,96.78,-0.29
+BBC4,Concat + RF,95.04,94.45,+0.59
+3Sources,MG-FBLS (ours),81.03,86.36,-5.33
+3Sources,Concat + LogReg,82.83,90.51,-7.68
+3Sources,Concat + SVM-RBF,79.23,89.96,-10.74
+3Sources,Concat + RF,90.51,89.37,+1.14
+Handwritten,MG-FBLS (ours),98.45,98.40,+0.05
+Handwritten,Concat + LogReg,98.45,98.45,+0.00
+Handwritten,Concat + SVM-RBF,98.60,98.60,+0.00
+Handwritten,Concat + RF,98.70,98.80,-0.10

@@ -1,0 +1,35 @@
+
+ROBUSTNESS on Handwritten   (20 folds per cell over seeds [42, 17], 0 folds skipped)
+
+--- noise ---
+      Best single view Concat + SVM-RBF         MG-FBLS
+level                                                  
+0.00     98.17 +- 1.05    98.62 +- 0.89   98.53 +- 0.98
+0.25     98.17 +- 1.12    98.62 +- 0.90   97.38 +- 1.49
+0.50     98.15 +- 1.01    98.58 +- 0.94   84.58 +- 2.32
+1.00     97.50 +- 2.59    98.30 +- 1.17   49.67 +- 4.12
+
+--- missing ---
+      Concat + SVM-RBF MG-FBLS (no renorm) MG-FBLS + renorm
+level                                                      
+0.0      98.62 +- 0.89       98.53 +- 0.98    98.53 +- 0.98
+0.1      97.53 +- 1.22       96.08 +- 1.45    97.40 +- 1.36
+0.3      92.35 +- 1.99       88.08 +- 1.73    92.78 +- 2.09
+0.5      80.05 +- 3.17       73.30 +- 3.39    83.53 +- 2.91
+
+SVD driver usage: {'gesdd': 140, 'gesvd': 0, 'gram': 0}
+
+Gain from test-time renormalisation, by missing-view rate:
+level
+0.0     0.00
+0.1     1.33
+0.3     4.70
+0.5    10.23
+
+-> If positive at p=0.3, absent-view handling stops being a
+   limitation and becomes a contribution.
+-> If ~0, the honest finding is that ZEROING the missing block is
+   what matters and the magnitude rescale is secondary.
+
+wrote C:\Users\LOQ\Desktop\MG-FBLS\results/robustness.csv and robustness.json
+ROBUST_EXIT=0

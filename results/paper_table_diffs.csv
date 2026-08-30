@@ -1,0 +1,64 @@
+table,method,dataset,paper,repo,delta
+Table 4 (macro-F1),TMC (reimpl.),3Sources,47.01,40.86,-6.15
+Table 4 (macro-F1),QMF (reimpl.),3Sources,61.26,56.99,-4.27
+Table 4 (macro-F1),RCML (reimpl.),3Sources,41.42,37.79,-3.63
+Table 3 (accuracy),QMF (reimpl.),3Sources,76.15,73.79,-2.36
+Table 4 (macro-F1),ETMC (reimpl.),3Sources,39.96,38.05,-1.91
+Table 3 (accuracy),TMC (reimpl.),3Sources,68.84,67.07,-1.77
+Table 3 (accuracy),RCML (reimpl.),3Sources,66.68,65.66,-1.02
+Table 4 (avg rank),ETMC (reimpl.),-- all --,10.20,11.20,+1.00
+Table 3 (accuracy),ETMC (reimpl.),3Sources,64.84,64.09,-0.75
+Table 3 (accuracy),QMF (reimpl.),BBC4,93.62,94.31,+0.69
+Table 4 (macro-F1),QMF (reimpl.),BBC4,93.34,94.01,+0.67
+Table 4 (avg rank),RSM-BLS,-- all --,6.00,5.40,-0.60
+Table 4 (macro-F1),CVA-Net (reimpl.),3Sources,57.05,56.53,-0.52
+Table 4 (avg rank),RCML (reimpl.),-- all --,11.60,11.20,-0.40
+Table 4 (avg rank),QMF (reimpl.),-- all --,10.80,10.40,-0.40
+Table 3 (accuracy),ETMC (reimpl.),BBCSport,98.65,98.41,-0.24
+Table 4 (macro-F1),TMC (reimpl.),Handwritten,97.90,97.66,-0.24
+Table 3 (accuracy),TMC (reimpl.),Handwritten,97.90,97.67,-0.23
+Table 3 (accuracy),QMF (reimpl.),Handwritten,97.42,97.20,-0.22
+Table 4 (macro-F1),QMF (reimpl.),Handwritten,97.42,97.20,-0.22
+Table 4 (avg rank),Best single view,-- all --,9.60,9.80,+0.20
+Table 4 (avg rank),MG-FBLS (ours),-- all --,7.80,8.00,+0.20
+Table 4 (avg rank),TMC (reimpl.),-- all --,10.80,11.00,+0.20
+Table 4 (avg rank),Concat + E-FBLS,-- all --,12.60,12.40,-0.20
+Table 4 (avg rank),MG-FBLS + stack,-- all --,10.60,10.40,-0.20
+Table 4 (avg rank),CVA-Net (reimpl.),-- all --,14.00,14.20,+0.20
+Table 3 (accuracy),TMC (reimpl.),BBC4,93.18,93.38,+0.20
+Table 3 (accuracy),CVA-Net (reimpl.),3Sources,73.58,73.38,-0.20
+Table 3 (accuracy),CCA + SVM,3Sources,84.04,83.85,-0.19
+Table 3 (accuracy),RCML (reimpl.),BBCSport,98.34,98.53,+0.19
+Table 4 (macro-F1),TMC (reimpl.),BBC4,92.93,93.12,+0.19
+Table 4 (macro-F1),ETMC (reimpl.),BBCSport,98.68,98.50,-0.18
+Table 4 (macro-F1),ETMC (reimpl.),BBC4,93.48,93.66,+0.18
+Table 3 (accuracy),ETMC (reimpl.),BBC4,93.67,93.82,+0.15
+Table 3 (accuracy),CVA-Net (reimpl.),BBC,96.21,96.07,-0.14
+Table 4 (macro-F1),RCML (reimpl.),BBCSport,98.40,98.53,+0.13
+Table 4 (macro-F1),CCA + SVM,3Sources,74.57,74.44,-0.13
+Table 3 (accuracy),RCML (reimpl.),BBC,97.05,96.92,-0.13
+Table 4 (macro-F1),RCML (reimpl.),BBC,97.13,97.00,-0.13
+Table 3 (accuracy),QMF (reimpl.),BBCSport,98.53,98.41,-0.12
+Table 4 (macro-F1),CVA-Net (reimpl.),BBC,96.30,96.18,-0.12
+Table 3 (accuracy),CVA-Net (reimpl.),BBCSport,96.75,96.63,-0.12
+Table 4 (macro-F1),CVA-Net (reimpl.),BBC4,91.12,91.00,-0.12
+Table 3 (accuracy),RCML (reimpl.),Handwritten,97.70,97.60,-0.10
+Table 4 (macro-F1),RCML (reimpl.),Handwritten,97.69,97.59,-0.10
+Table 3 (accuracy),CVA-Net (reimpl.),BBC4,91.18,91.09,-0.09
+Table 4 (macro-F1),RCML (reimpl.),BBC4,92.74,92.83,+0.09
+Table 3 (accuracy),QMF (reimpl.),BBC,96.74,96.65,-0.09
+Table 4 (macro-F1),QMF (reimpl.),BBC,96.82,96.74,-0.08
+Table 3 (accuracy),TMC (reimpl.),BBCSport,98.41,98.47,+0.06
+Table 3 (accuracy),TMC (reimpl.),BBC,96.92,96.87,-0.05
+Table 4 (macro-F1),TMC (reimpl.),BBC,97.01,96.96,-0.05
+Table 4 (macro-F1),TMC (reimpl.),BBCSport,98.47,98.52,+0.05
+Table 3 (accuracy),RCML (reimpl.),BBC4,93.09,93.14,+0.05
+Table 4 (macro-F1),QMF (reimpl.),BBCSport,98.64,98.61,-0.03
+Table 3 (accuracy),MG-FBLS + stack,Handwritten,98.67,98.70,+0.03
+Table 3 (accuracy),ETMC (reimpl.),BBC,96.79,96.82,+0.03
+Table 4 (macro-F1),MG-FBLS + stack,Handwritten,98.67,98.70,+0.03
+Table 4 (macro-F1),CVA-Net (reimpl.),Handwritten,97.83,97.81,-0.02
+Table 4 (macro-F1),ETMC (reimpl.),BBC,96.88,96.90,+0.02
+Table 4 (macro-F1),MG-FBLS (ours),Handwritten,98.57,98.58,+0.01
+Table 3 (accuracy),CVA-Net (reimpl.),Handwritten,97.83,97.82,-0.01
+Table 3 (accuracy),MG-FBLS (ours),Handwritten,98.57,98.58,+0.01

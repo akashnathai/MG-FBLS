@@ -1,0 +1,32 @@
+{
+ "environments": {
+  "colab": {
+   "label": "Colab (notebook of record)",
+   "role": "produced the numbers printed in the manuscript",
+   "python": "3.12.13",
+   "numpy": "2.0.2",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1",
+   "torch": "2.11.0+cu128",
+   "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+   "processor": "x86_64",
+   "cpu_count": 2,
+   "device_closed_form": "CPU (2 cores)",
+   "device_neural": "CUDA (Tesla T4)"
+  },
+  "local": {
+   "label": "Local workstation (this repository)",
+   "role": "independent re-run of the identical code path",
+   "python": "3.13.9",
+   "numpy": "2.3.5",
+   "scipy": "1.16.3",
+   "sklearn": "1.7.2",
+   "torch": "2.12.0+cpu",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+   "cpu_count": 20,
+   "device_closed_form": "CPU (20 cores)",
+   "device_neural": "CPU (20 cores)"
+  }
+ }
+}

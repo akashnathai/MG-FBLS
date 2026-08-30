@@ -1,0 +1,491 @@
+{
+ "tolerance": 0.01,
+ "n_cells": 170,
+ "counts": {
+  "identical": 117,
+  "device-dependent": 47,
+  "fold-count fix": 4,
+  "library-dependent": 2
+ },
+ "deterministic_identical": 106,
+ "deterministic_total": 106,
+ "differing": [
+  {
+   "metric": "acc",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 96.75,
+   "repo": 96.63,
+   "delta": -0.12,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.21,
+   "repo": 96.07,
+   "delta": -0.14,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 91.18,
+   "repo": 91.09,
+   "delta": -0.09,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 73.58,
+   "repo": 73.38,
+   "delta": -0.2,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.83,
+   "repo": 97.82,
+   "delta": -0.01,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.3,
+   "repo": 96.18,
+   "delta": -0.12,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 91.12,
+   "repo": 91.0,
+   "delta": -0.12,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 57.05,
+   "repo": 56.53,
+   "delta": -0.52,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "CVA-Net (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.83,
+   "repo": 97.81,
+   "delta": -0.02,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.65,
+   "repo": 98.41,
+   "delta": -0.24,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.79,
+   "repo": 96.82,
+   "delta": 0.03,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.67,
+   "repo": 93.82,
+   "delta": 0.15,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "ETMC (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 64.84,
+   "repo": 64.09,
+   "delta": -0.75,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.68,
+   "repo": 98.5,
+   "delta": -0.18,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.88,
+   "repo": 96.9,
+   "delta": 0.02,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "ETMC (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.48,
+   "repo": 93.66,
+   "delta": 0.18,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "ETMC (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 39.96,
+   "repo": 38.05,
+   "delta": -1.91,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.53,
+   "repo": 98.41,
+   "delta": -0.12,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.74,
+   "repo": 96.65,
+   "delta": -0.09,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.62,
+   "repo": 94.31,
+   "delta": 0.69,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "QMF (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 76.15,
+   "repo": 73.79,
+   "delta": -2.36,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "QMF (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.42,
+   "repo": 97.2,
+   "delta": -0.22,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.64,
+   "repo": 98.61,
+   "delta": -0.03,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.82,
+   "repo": 96.74,
+   "delta": -0.08,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "QMF (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.34,
+   "repo": 94.01,
+   "delta": 0.67,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "QMF (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 61.26,
+   "repo": 56.99,
+   "delta": -4.27,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "QMF (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.42,
+   "repo": 97.2,
+   "delta": -0.22,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.34,
+   "repo": 98.53,
+   "delta": 0.19,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 97.05,
+   "repo": 96.92,
+   "delta": -0.13,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.09,
+   "repo": 93.14,
+   "delta": 0.05,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "RCML (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 66.68,
+   "repo": 65.66,
+   "delta": -1.02,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "RCML (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.7,
+   "repo": 97.6,
+   "delta": -0.1,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.4,
+   "repo": 98.53,
+   "delta": 0.13,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 97.13,
+   "repo": 97.0,
+   "delta": -0.13,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "RCML (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 92.74,
+   "repo": 92.83,
+   "delta": 0.09,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "RCML (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 41.42,
+   "repo": 37.79,
+   "delta": -3.63,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "RCML (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.69,
+   "repo": 97.59,
+   "delta": -0.1,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.41,
+   "repo": 98.47,
+   "delta": 0.06,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 96.92,
+   "repo": 96.87,
+   "delta": -0.05,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 93.18,
+   "repo": 93.38,
+   "delta": 0.2,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "TMC (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 68.84,
+   "repo": 67.07,
+   "delta": -1.77,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "TMC (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.9,
+   "repo": 97.67,
+   "delta": -0.23,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBCSport",
+   "notebook": 98.47,
+   "repo": 98.52,
+   "delta": 0.05,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBC",
+   "notebook": 97.01,
+   "repo": 96.96,
+   "delta": -0.05,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "TMC (reimpl.)",
+   "dataset": "BBC4",
+   "notebook": 92.93,
+   "repo": 93.12,
+   "delta": 0.19,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "TMC (reimpl.)",
+   "dataset": "3Sources",
+   "notebook": 47.01,
+   "repo": 40.86,
+   "delta": -6.15,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "TMC (reimpl.)",
+   "dataset": "Handwritten",
+   "notebook": 97.9,
+   "repo": 97.66,
+   "delta": -0.24,
+   "status": "device-dependent"
+  },
+  {
+   "metric": "acc",
+   "method": "MG-FBLS (ours)",
+   "dataset": "Handwritten",
+   "notebook": 98.57,
+   "repo": 98.58,
+   "delta": 0.01,
+   "status": "fold-count fix"
+  },
+  {
+   "metric": "f1",
+   "method": "MG-FBLS (ours)",
+   "dataset": "Handwritten",
+   "notebook": 98.57,
+   "repo": 98.58,
+   "delta": 0.01,
+   "status": "fold-count fix"
+  },
+  {
+   "metric": "acc",
+   "method": "MG-FBLS + stack",
+   "dataset": "Handwritten",
+   "notebook": 98.67,
+   "repo": 98.7,
+   "delta": 0.03,
+   "status": "fold-count fix"
+  },
+  {
+   "metric": "f1",
+   "method": "MG-FBLS + stack",
+   "dataset": "Handwritten",
+   "notebook": 98.67,
+   "repo": 98.7,
+   "delta": 0.03,
+   "status": "fold-count fix"
+  },
+  {
+   "metric": "acc",
+   "method": "CCA + SVM",
+   "dataset": "3Sources",
+   "notebook": 84.04,
+   "repo": 83.85,
+   "delta": -0.19,
+   "status": "library-dependent"
+  },
+  {
+   "metric": "f1",
+   "method": "CCA + SVM",
+   "dataset": "3Sources",
+   "notebook": 74.57,
+   "repo": 74.44,
+   "delta": -0.13,
+   "status": "library-dependent"
+  }
+ ]
+}
